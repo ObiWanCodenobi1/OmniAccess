@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-genai
+pymupdf
+pdfplumber
+Pillow
+python-multipart
+pydantic
+sqlalchemy
